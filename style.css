@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 1440px;
+  border: 2px solid black;
+  display: flex;
+  margin-left: 20px;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.header {
+  column-gap: 30px;
+}
+
+.nambe {
+  width: 940px;
+  height: 25px;
+  padding-top: 10px;
+  padding-left: 15px;
+  
+}
+
+.text {
+  width: 289px;
+  height: 25px;
+  padding-top: 10px;
+  column-gap: 30px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   display: flex;
+    align-items: center;
+    column-gap: 350px;
+}
+
+.images {
+  width: 500px;
+  margin-top: 10px;
+  display: flex;
+}
+
+.images img {
+  width: 100%;
+}
+
+.image {
+  width: 286px;
+  height: 596px;
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+.image img {
+  width: 100%;
+}
+
+.title {
+  height: 45px;
+  
+}
+
+.cards {
+  border: 2px solid black;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  width: 286px;
+}
+
+.card img {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-btn {
+  width: 254px;
+  height: 48px;
+  border: 2px solid #ffca33;
+  border-radius: 4px;
+  background-color: #ffca33;
+  color: white;
+}
+
+.card-title {
+  color: #041a3f;
+}
+
+.card-price {
+  color: #041a3f;
+}
+
+.card-size {
+  color: grey;
+}
+
+.card-text {
+  color: grey;
+  padding-top: 50px
+  
+}
+
+.titles {
+  color: #ffca33;
+  padding-left: 50px;
+ 
+}
+
+.card-textt {
+    padding-top: 5px;
+    display: flex;
+    color: red;
+  
+}
+
